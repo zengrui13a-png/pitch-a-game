@@ -19,7 +19,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 # Twist and criteria fit (in priority order):
 # The game is LOADING — you ARE the loading screen, not the hero.
 # 1. One-line pitch: title + hook in a single line ("you're the loading
-#    screen — stall players with mini-games while the world loads behind you").
+#    screen — stall players ... while the world loads behind you").
 # 2. Original: a premise not seen before — playing the loading screen
 #    itself, instead of a familiar genre with a new coat of paint.
 # 3. Clear on first read: "stall players with mini-games while the

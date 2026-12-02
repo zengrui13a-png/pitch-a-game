@@ -27,7 +27,7 @@ Note from the brief: "The strongest pitches conjure a moment of play in a single
 | 2 | LOADING: you are the loading screen, stalling impatient players with mini-games while the world loads behind you. | 113 | You ARE the loading screen; stall players while the world loads |
 | 3 | BOSS THERAPY: play the final boss's therapist and talk each monster out of fighting you. | 88 | Talk bosses out of fighting instead of fighting them |
 | 4 | GHOST CAFE: a cozy cafe sim where your customers are ghosts, and every order is their last unfinished wish. | 107 | Cozy cafe, ghost customers, each order is a last wish |
-| 5 | ECHO RUN: you play a speedrunner's ghost, haunting your own best run to sabotage it before it beats you. | 104 | Haunt your own best speedrun to sabotage it before it beats you |
+| 5 | ECHO RUN: you play a speedrunner's ghost, haunting your own best run to sabotage it before it beats you. | 104 | Haunt your own best speedrun to sabotage it |
 
 Competitor line noted in the survey (NOT copied): a lighthouse keeper turning the light OFF so crashed ships become levels. None of the candidates above reuse that idea.
 
